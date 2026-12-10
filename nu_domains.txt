@@ -371,6 +371,7 @@
 1ci.nu
 1cms.nu
 1cru.nu
+1d.nu
 1day.nu
 1e100.nu
 1f.nu
@@ -4195,7 +4196,6 @@ aircover.nu
 aircoverplus.nu
 aircovullen.nu
 airdoor.nu
-airdrop.nu
 aire.nu
 aiready.nu
 aireal.nu
@@ -4781,6 +4781,7 @@ akutladda.nu
 akutladdaren.nu
 akutladdning.nu
 akutlaegehelikopter.nu
+akutmatlagning.nu
 akutmed.nu
 akutmottagningen.nu
 akutnaprapaten.nu
@@ -5060,6 +5061,7 @@ alesto.nu
 aletheia.nu
 aletta.nu
 aleven.nu
+alevi.nu
 alex-alltiallo.nu
 alex.nu
 alexa.nu
@@ -6491,6 +6493,7 @@ ambachtswerf.nu
 ambartak.nu
 ambassad.nu
 ambassade.nu
+amber.nu
 amberbay.nu
 amberg.nu
 amberscript.nu
@@ -7126,7 +7129,6 @@ androuet.nu
 andrs.nu
 andrum.nu
 andrumdalarna.nu
-andrummet.nu
 andsbjerg.nu
 andullation.nu
 andweb.nu
@@ -7854,7 +7856,6 @@ anygswed.nu
 anyman.nu
 anytime.nu
 anytone.nu
-anytray.nu
 anyware.nu
 anywaydoors.nu
 anz.nu
@@ -9476,6 +9477,7 @@ artrosklubben.nu
 artroskopi.nu
 artrosportal.nu
 artrosportalen.nu
+arts.nu
 artsave.nu
 artschool.nu
 artscreen.nu
@@ -9550,7 +9552,6 @@ arvision.nu
 arvo.nu
 arvogtestamente.nu
 arvsfonden.nu
-arvsfrid.nu
 arvskifte.nu
 arvsro.nu
 arvsskatt.nu
@@ -10634,6 +10635,7 @@ aurasoma.nu
 aurel.nu
 aurelius.nu
 aurell.nu
+auren.nu
 aurena.nu
 aureus.nu
 aurevia.nu
@@ -10998,7 +11000,6 @@ autopartner.nu
 autopartners.nu
 autopech.nu
 autoperformance.nu
-autoperformante.nu
 autopilot.nu
 autopiloten.nu
 autoplan.nu
@@ -12026,6 +12027,7 @@ babygear.nu
 babyguiden.nu
 babygym.nu
 babyhjalp.nu
+babyklader.nu
 babykleding.nu
 babykledingonline.nu
 babyland.nu
@@ -12087,6 +12089,7 @@ back-to-basic.nu
 back-to-nature.nu
 back-up.nu
 back.nu
+back2back.nu
 back2business.nu
 back2earth.nu
 back2nature.nu
@@ -12524,6 +12527,7 @@ bakerenogkokken.nu
 bakerhughes.nu
 bakery.nu
 bakfickan-visby.nu
+bakfickan.nu
 bakfiets.nu
 bakfull.nu
 bakfylla.nu
@@ -17216,7 +17220,6 @@ billiga-flyg.nu
 billiga-flygbiljetter.nu
 billiga-forsakringar.nu
 billiga-hotell.nu
-billiga-mobilabonnemang.nu
 billiga-skor.nu
 billiga-webbhotell.nu
 billiga.nu
@@ -17228,7 +17231,6 @@ billigaflygbiljetter.nu
 billigaflygbolag.nu
 billigaforsakringar.nu
 billigafotbollsresor.nu
-billigahemsidor.nu
 billigahotell.nu
 billigaklubbor.nu
 billigakryssningar.nu
@@ -17259,7 +17261,6 @@ billigastemobil.nu
 billigastemobilabonnemang.nu
 billigastemobiltbredband.nu
 billigastetimmen.nu
-billigastewebbhotell.nu
 billigastugorisalen.nu
 billigautemobler.nu
 billigavinterdack.nu
@@ -18885,7 +18886,6 @@ bliredo.nu
 blirjagsen.nu
 blirvarldenbattre.nu
 blis.nu
-blisams.nu
 bliscout.nu
 blisjukvardare.nu
 blismal.nu
@@ -20210,7 +20210,6 @@ bokapassistockholm.nu
 bokaplus.nu
 bokaporrfritt.nu
 bokapt.nu
-bokapush.nu
 bokaren.nu
 bokaresa.nu
 bokarisk.nu
@@ -21388,6 +21387,7 @@ bostadskarriar.nu
 bostadskoll.nu
 bostadskollen.nu
 bostadskortet.nu
+bostadskostockholm.nu
 bostadslaget.nu
 bostadslan.nu
 bostadslyftet.nu
@@ -25001,6 +25001,7 @@ byggkontroll.nu
 byggkontrollpartner.nu
 byggkran.nu
 byggkredit.nu
+byggkvitto.nu
 bygglager.nu
 bygglaget.nu
 bygglanken.nu
@@ -25507,6 +25508,7 @@ c-zone.nu
 c.nu
 c0.nu
 c02direct.nu
+c1.nu
 c10.nu
 c1000.nu
 c1s.nu
@@ -26796,7 +26798,6 @@ casino-eye.nu
 casino-freespin.nu
 casino-freespins.nu
 casino-jackpot.nu
-casino-live.nu
 casino-med-revolut.nu
 casino-med-snabba-uttag.nu
 casino-med-swish.nu
@@ -30264,6 +30265,7 @@ communica.nu
 communicare.nu
 communicate.nu
 communicatie.nu
+communicatieadvies.nu
 communicatiearchitect.nu
 communicatiebrigade.nu
 communicatiecheck.nu
@@ -31613,7 +31615,6 @@ creativeevents.nu
 creativefridays.nu
 creativehair.nu
 creativehearts.nu
-creativehive.nu
 creativehome.nu
 creativelab.nu
 creativelife.nu
@@ -32425,7 +32426,6 @@ cyberfusion.nu
 cyberfuture.nu
 cybergene.nu
 cyberhem.nu
-cyberhus.nu
 cyberhygien.nu
 cyberhygiene.nu
 cyberia.nu
@@ -32656,7 +32656,6 @@ d-g-k.nu
 d-k.nu
 d-light.nu
 d-link.nu
-d-mannose.nu
 d-park.nu
 d-play.nu
 d-projects.nu
@@ -33975,6 +33974,7 @@ datdus.nu
 datea.nu
 dateally.nu
 dateandtime.nu
+dateguiden.nu
 datejonathan.nu
 datek.nu
 dateliinfrateknik.nu
@@ -36473,6 +36473,7 @@ dhh.nu
 dhhl.nu
 dhikr.nu
 dhillon.nu
+dhis2.nu
 dhkonsult.nu
 dhl.nu
 dhlparcel.nu
@@ -36590,7 +36591,6 @@ diamantringar.nu
 diamantskaering.nu
 diamanttavlor.nu
 diamed.nu
-diamond.nu
 diamondcard.nu
 diamonddrinks.nu
 diamondfund.nu
@@ -37892,7 +37892,6 @@ ditregnskab.nu
 ditrum.nu
 ditseizoen.nu
 ditservice.nu
-ditt-tryck.nu
 ditt.nu
 ditta.nu
 dittbarn.nu
@@ -39048,6 +39047,7 @@ dota.nu
 dotbee.nu
 dotbusiness.nu
 dotcom.nu
+dotcommedia.nu
 dotconnected.nu
 dotdesign.nu
 dotdotdot.nu
@@ -39555,6 +39555,7 @@ driftstatus.nu
 driftteamgotland.nu
 driftteknik.nu
 drifttekniker.nu
+driftval.nu
 driftverket.nu
 driftwood.nu
 drijf.nu
@@ -42173,6 +42174,7 @@ efm1075.nu
 efmusic.nu
 efn.nu
 efo.nu
+efodia.nu
 efolket.nu
 efp.nu
 efparken.nu
@@ -42458,6 +42460,7 @@ eigen-wijs-heid.nu
 eigen-wijs.nu
 eigen-wijsheid.nu
 eigen-wijze.nu
+eigen.nu
 eigenbediening.nu
 eigenbedrijfstarten.nu
 eigenbeheer.nu
@@ -42550,7 +42553,6 @@ eipgroup.nu
 eipsec.nu
 eipsecurity.nu
 eir.nu
-eira.nu
 eirafix.nu
 eirefelt.nu
 eis.nu
@@ -42602,7 +42604,6 @@ ejh.nu
 ejk.nu
 ejkraft.nu
 ejm.nu
-ejma.nu
 ejms.nu
 ejn.nu
 ejourneys.nu
@@ -43392,6 +43393,7 @@ elektrikerbotkyrka.nu
 elektrikerbromma.nu
 elektrikerdalarna.nu
 elektrikerdanderyd.nu
+elektrikerdirekt.nu
 elektrikere.nu
 elektrikeren.nu
 elektrikereskilstuna.nu
@@ -44366,6 +44368,7 @@ emittent.nu
 emixion.nu
 emk.nu
 emkab.nu
+emkonomi.nu
 eml.nu
 emland.nu
 emlid.nu
@@ -46204,6 +46207,7 @@ ernstromsgruppen.nu
 ernstson.nu
 ernstsson.nu
 ernstyoung.nu
+ero.nu
 erognan.nu
 erol.nu
 eroom.nu
@@ -47142,6 +47146,7 @@ euv.nu
 euvarumarke.nu
 euxpraktik.nu
 euzos.nu
+ev-sweden.nu
 ev.nu
 ev4rent.nu
 ev8.nu
@@ -47532,6 +47537,7 @@ evro.nu
 evroc.nu
 evrysdi.nu
 evs.nu
+evsweden.nu
 evt.nu
 evtronik.nu
 evu.nu
@@ -50275,6 +50281,7 @@ fightingfit.nu
 fightlife.nu
 fightnight.nu
 fightsports.nu
+figjam.nu
 figo.nu
 figsportfiske.nu
 figtree.nu
@@ -52137,6 +52144,7 @@ flowtraders.nu
 flowtron.nu
 flowvortex369.nu
 floww.nu
+flowx.nu
 flowyourmind.nu
 floxx.nu
 flp.nu
@@ -52653,6 +52661,7 @@ fodmap.nu
 fodmapdieet.nu
 fodo.nu
 fodpleje.nu
+fodra.nu
 fodterapi.nu
 foedselsdagsfest.nu
 foens.nu
@@ -54302,6 +54311,7 @@ framia.nu
 framkalla-bilder.nu
 framkalla.nu
 framkallabilder.nu
+framkallagratis.nu
 framkoll.nu
 framme.nu
 framna.nu
@@ -54622,6 +54632,7 @@ fredrikshamn.nu
 fredrikslund.nu
 fredriksmith.nu
 fredriksoderlund.nu
+fredrikson.nu
 fredriksons.nu
 fredriksson-och.nu
 fredriksson.nu
@@ -55283,6 +55294,7 @@ fritidvildmark.nu
 fritisresor.nu
 fritliv.nu
 fritsch.nu
+fritsche.nu
 fritsjurgens.nu
 fritslaif.nu
 fritt.nu
@@ -55862,7 +55874,6 @@ funderingsonderzoek.nu
 fundins.nu
 fundly.nu
 fundo.nu
-fundofsweden.nu
 fundor.nu
 fundraising.nu
 fundsnetwork.nu
@@ -57220,6 +57231,7 @@ gcon.nu
 gconsult.nu
 gcp.nu
 gcs.nu
+gct.nu
 gcz.nu
 gd.nu
 gda.nu
@@ -58744,6 +58756,7 @@ gladasvansen.nu
 gladfamilie.nu
 gladfod.nu
 gladh.nu
+gladheter.nu
 gladhud.nu
 gladhund.nu
 gladius.nu
@@ -60078,7 +60091,6 @@ goodforu.nu
 goodforyou.nu
 goodgame.nu
 goodgovernance.nu
-goodgrowth.nu
 goodguys.nu
 goodguysit.nu
 goodhealth.nu
@@ -61002,7 +61014,6 @@ graveriet.nu
 graversen.nu
 gravesen.nu
 gravgaard.nu
-gravidfoto.nu
 gravidguiden.nu
 gravidinfo.nu
 graviditet.nu
@@ -63750,6 +63761,7 @@ hamaker.nu
 hamalainen.nu
 hamat.nu
 hamberg.nu
+hamborg.nu
 hambraeus.nu
 hamburg.nu
 hamburgare.nu
@@ -63926,7 +63938,6 @@ handbollsligan.nu
 handbollsresor.nu
 handbollsskor.nu
 handbook.nu
-handcenteroresund.nu
 handchirurg.nu
 handdesinfektion.nu
 handdoeken.nu
@@ -64068,6 +64079,7 @@ handymand.nu
 handymanmrschmidt.nu
 handymann.nu
 handymanstockholm.nu
+handymansverige.nu
 handymen.nu
 handz.nu
 hane.nu
@@ -64635,6 +64647,7 @@ harsfalt.nu
 harsjo.nu
 harskartekniker.nu
 harsma.nu
+harstad.nu
 harstallet.nu
 harstena.nu
 harstigen.nu
@@ -66099,6 +66112,7 @@ heltute.nu
 helva.nu
 helvete.nu
 helveteseld.nu
+helvoirt.nu
 hem-sidan.nu
 hem.nu
 hem123.nu
@@ -66285,7 +66299,6 @@ hemmaplan.nu
 hemmapusslet.nu
 hemmashoppen.nu
 hemmasidan.nu
-hemmassage.nu
 hemmat.nu
 hemmatekniker.nu
 hemmatema.nu
@@ -67653,6 +67666,7 @@ hittabolanet.nu
 hittabostad.nu
 hittabredbandet.nu
 hittabrf.nu
+hittabuss.nu
 hittabyggfirma.nu
 hittabyra.nu
 hittacasinospel.nu
@@ -67814,7 +67828,6 @@ hiv-testen.nu
 hiv.nu
 hive.nu
 hivecreative.nu
-hivecreatives.nu
 hivemind.nu
 hives.nu
 hivplus.nu
@@ -68295,6 +68308,7 @@ hockeytime.nu
 hockeytransfers.nu
 hockeyvm.nu
 hockeyzonen.nu
+hockit.nu
 hocks.nu
 hoco.nu
 hod.nu
@@ -68342,6 +68356,7 @@ hoejepaneler.nu
 hoek.nu
 hoeke.nu
 hoekenblok.nu
+hoekie.nu
 hoekman.nu
 hoeksel.nu
 hoeksema.nu
@@ -75415,6 +75430,7 @@ internrevision.nu
 internrevisor.nu
 internrevisorerna.nu
 internrevisorn.nu
+internt-aterbygg.nu
 internt.nu
 interntransport.nu
 internum.nu
@@ -76230,7 +76246,6 @@ islaibizabonita.nu
 islam.nu
 islamhelpdesk.nu
 islamic-relief.nu
-islamismhydran.nu
 islamshop.nu
 island.nu
 islander.nu
@@ -77342,7 +77357,6 @@ jamforcasinon.nu
 jamforelavtal.nu
 jamforelbil.nu
 jamforfastighetsmaklare.nu
-jamforforsakring.nu
 jamforforvaltare.nu
 jamforkreditkort.nu
 jamforlan.nu
@@ -77919,6 +77933,7 @@ jemark.nu
 jemas.nu
 jemg.nu
 jemo.nu
+jemoeder.nu
 jempowerment.nu
 jemtex.nu
 jemtfast.nu
@@ -79765,6 +79780,7 @@ julklappsalliansen.nu
 julklappsbutiken.nu
 julklappsguide.nu
 julklappsguiden.nu
+julklappskollen.nu
 julklappskortet.nu
 julklappskungen.nu
 julklappsleken.nu
@@ -80259,6 +80275,7 @@ kaalstad.nu
 kaaman.nu
 kaampi.nu
 kaan.nu
+kaanag.nu
 kaandorp.nu
 kaap.nu
 kaaphoorn.nu
@@ -83851,6 +83868,7 @@ kleppemotorsport.nu
 kleri.nu
 klerks.nu
 klerkx.nu
+kletsnat.nu
 kletsplaatje.nu
 kleur.nu
 kleurbekennen.nu
@@ -85643,6 +85661,7 @@ kontaktmig.nu
 kontaktor.nu
 kontaktos.nu
 kontantfritt.nu
+kontantkortgratis.nu
 kontantsmart.nu
 kontantum.nu
 kontek.nu
@@ -87777,7 +87796,6 @@ kunskapstest.nu
 kunskapstester.nu
 kunskapsverket.nu
 kunst-art.nu
-kunst.nu
 kunstart.nu
 kunstblik.nu
 kunstbloemen.nu
@@ -88383,6 +88401,7 @@ kylpartner.nu
 kylrum.nu
 kylservice.nu
 kylserviceskaraborg.nu
+kylsnabben.nu
 kylteknik.nu
 kyltekniker.nu
 kyltjanst.nu
@@ -91000,6 +91019,7 @@ leidseplein.nu
 leidsesleutels.nu
 leidsterstoel.nu
 leidswater.nu
+leidwijs.nu
 leiebil.nu
 leif-klasson.nu
 leif.nu
@@ -91967,6 +91987,7 @@ lfis.nu
 lfj.nu
 lfkurser.nu
 lfleet.nu
+lfmedelpad.nu
 lfn.nu
 lfnlarm.nu
 lfnlarmtjanster.nu
@@ -92024,7 +92045,6 @@ lhots.nu
 lhp.nu
 lhrmanagement.nu
 lhs.nu
-lhsweden.nu
 lhtransport.nu
 lhub.nu
 li-co.nu
@@ -93270,7 +93290,6 @@ lippinkhof.nu
 lippo.nu
 lipponen.nu
 lips.nu
-lipsofsweden.nu
 lipton.nu
 liptonicetea.nu
 liptonteas.nu
@@ -94058,6 +94077,7 @@ loadspreaders.nu
 loafers.nu
 loalava.nu
 loan.nu
+loanagent.nu
 loans.nu
 loark.nu
 lob.nu
@@ -94515,7 +94535,6 @@ lolo.nu
 lols.nu
 lom.nu
 loma.nu
-lomaapp.nu
 lomad.nu
 lomaleri.nu
 loman.nu
@@ -95013,6 +95032,7 @@ lovangersbygg.nu
 lovaro.nu
 lovart.nu
 lovastradgard.nu
+lovatalent.nu
 lovberg.nu
 lovbrand.nu
 lovbyg.nu
@@ -95057,7 +95077,6 @@ loveskara.nu
 lovestorm.nu
 lovestory.nu
 lovestrandell.nu
-lovetaste.nu
 lovethegame.nu
 lovetoys.nu
 loveyourbrand.nu
@@ -96026,6 +96045,7 @@ lyckliga.nu
 lyckligaevi.nu
 lyckligajyckar.nu
 lyckligare.nu
+lyckligochlevande.nu
 lyckligtliv.nu
 lycklis.nu
 lycko.nu
@@ -96336,6 +96356,7 @@ m8n.nu
 m8s.nu
 m9.nu
 ma-battre.nu
+ma-bygg.nu
 ma-design.nu
 ma-system.nu
 ma.nu
@@ -96551,6 +96572,7 @@ macrovisions.nu
 macs.nu
 macservice.nu
 macsupport.nu
+mact.nu
 mactraining.nu
 macuisine.nu
 macula-ei.nu
@@ -99029,6 +99051,7 @@ matamig.nu
 matamore.nu
 matapa.nu
 matapoteket.nu
+matar.nu
 mataravlasning.nu
 matarbyte.nu
 matare.nu
@@ -101094,7 +101117,6 @@ menswerk.nu
 menszaken.nu
 mentaalfit.nu
 mentaalsterk.nu
-mentacore.nu
 mental-sundhed.nu
 mentalamuskler.nu
 mentalavgiftning.nu
@@ -101177,6 +101199,7 @@ meraktiv.nu
 meraliv.nu
 meraljus.nu
 meramassage.nu
+meramat.nu
 meramening.nu
 meramig.nu
 meraminne.nu
@@ -102595,7 +102618,6 @@ miljopennor.nu
 miljopodden.nu
 miljoportalen.nu
 miljoprint.nu
-miljoprodukter.nu
 miljoprovningsmyndigheten.nu
 miljorapport.nu
 miljoreleasing.nu
@@ -103688,6 +103710,7 @@ mittskolval.nu
 mittslakttrad.nu
 mittslap.nu
 mittsmartahem.nu
+mittsolskydd.nu
 mittsommar.nu
 mittstockholm.nu
 mittstraket.nu
@@ -104834,6 +104857,7 @@ moneyoubank.nu
 moneypenny.nu
 moneytrainmagic.nu
 mongarage.nu
+monger.nu
 mongo.nu
 mongodb.nu
 mongoliska.nu
@@ -105379,7 +105403,6 @@ moster.nu
 mosterd.nu
 mostert.nu
 mostly.nu
-mostlyharmless.nu
 mostphotos.nu
 mostrom.nu
 mostue.nu
@@ -106468,6 +106491,7 @@ musik-til-fest.nu
 musik.nu
 musikal.nu
 musikanten.nu
+musikarkitekterna.nu
 musikbanko.nu
 musikbingo.nu
 musikbranschen.nu
@@ -107802,7 +107826,6 @@ natm.nu
 natmat.nu
 natmatkasse.nu
 nato-band.nu
-nato.nu
 natoband.nu
 natour.nu
 natravel.nu
@@ -108854,6 +108877,7 @@ netrebel.nu
 netrevision.nu
 netric.nu
 netricsales.nu
+netro.nu
 netroad.nu
 netropolis.nu
 netrunner.nu
@@ -109305,7 +109329,6 @@ nexusautomotive.nu
 nexusepd.nu
 nexushederjonkopingslan.nu
 nexustable.nu
-nexvel.nu
 nexxt.nu
 neye.nu
 nez.nu
@@ -109898,6 +109921,7 @@ ninjalaser.nu
 ninjalive.nu
 ninjascasino.nu
 ninjutsu.nu
+ninkasi.nu
 ninn.nu
 ninni.nu
 ninnie.nu
@@ -111959,16 +111983,20 @@ notube.nu
 notubiz.nu
 notum.nu
 notvakt.nu
+notweed.nu
 nou.nu
 nougoed.nu
 noukah.nu
 nour.nu
 nourish.nu
 nourkrin.nu
+nouveau-visage.nu
 nouveau.nu
 nouveaubeauty.nu
 nouveaufastigheter.nu
+nouveauvisage.nu
 nouw.nu
+nouwen.nu
 nouwens.nu
 nov.nu
 nova.nu
@@ -112333,7 +112361,6 @@ nu-domainsonline.nu
 nu-e.nu
 nu-ishetmoment.nu
 nu-it.nu
-nu-jij.nu
 nu-name-online.nu
 nu-name.nu
 nu-nameonline.nu
@@ -112772,7 +112799,6 @@ nyacasinobonusar.nu
 nyacasinon.nu
 nyacasinon2017.nu
 nyacasinononline.nu
-nyacasinonsverige.nu
 nyacasinonutansvensklicens.nu
 nyacasinoonline.nu
 nyacasinos.nu
@@ -113757,6 +113783,7 @@ oei.nu
 oek.nu
 oekologi.nu
 oekraine.nu
+oel.nu
 oeland.nu
 oelrich.nu
 oels.nu
@@ -113786,7 +113813,6 @@ oeresundgo.nu
 oeresundpay.nu
 oeresundpendlar.nu
 oeresundpendler.nu
-oerfit.nu
 oergezond.nu
 oerik.nu
 oerkr8.nu
@@ -113844,6 +113870,7 @@ offentligautbildningar.nu
 offentligchef.nu
 offentligekonomi.nu
 offentligforsvarare.nu
+offentlighandling.nu
 offentlighetsprincip.nu
 offentligkompetens.nu
 offentligmarknad.nu
@@ -114771,6 +114798,7 @@ omsorgsjobb.nu
 omsorgskartan.nu
 omsorgskurven.nu
 omsorgsmedicin.nu
+omsorgsporten.nu
 omsorgsproffsen.nu
 omsorgsresor.nu
 omsorgsrevolutionen.nu
@@ -116451,6 +116479,7 @@ orgaandonatie.nu
 organdonation.nu
 organdonor.nu
 organfestival.nu
+organic.nu
 organice.nu
 organicmakers.nu
 organicmarket.nu
@@ -118649,7 +118678,6 @@ partier.nu
 partiet.nu
 partifinansiering.nu
 partifri.nu
-partifynd.nu
 partiguiden.nu
 partihandel.nu
 partijhandel.nu
@@ -119486,7 +119514,6 @@ pelarnehult.nu
 pelatools.nu
 peleva.nu
 pelgrim.nu
-pelgrimeren.nu
 pelgrimskerk.nu
 pelia.nu
 pelibygg.nu
@@ -120010,6 +120037,7 @@ persien.nu
 persienn.nu
 persienner.nu
 persiennerstockholm.nu
+persiennexperten.nu
 persiennfabriken.nu
 persienngiganten.nu
 persienngubben.nu
@@ -121154,6 +121182,7 @@ pitstop-glostrup.nu
 pitstop.nu
 pitsund.nu
 pitt.nu
+pitten.nu
 pittig.nu
 pitviper.nu
 pitzner.nu
@@ -121822,6 +121851,7 @@ pleisters.nu
 plej.nu
 plejaderna.nu
 plejd.nu
+plejda.nu
 plejeforsikring.nu
 plek.nu
 plekje.nu
@@ -122583,6 +122613,7 @@ poolshopen.nu
 poolsnack.nu
 poolsommar.nu
 poolspecialisten.nu
+poolspel.nu
 poolstar.nu
 poolstockholm.nu
 poolsupport.nu
@@ -122696,6 +122727,7 @@ popup-store.nu
 popup.nu
 popupbar.nu
 popupcinema.nu
+popuplists.nu
 popupmuseum.nu
 popupradio.nu
 popups.nu
@@ -123824,7 +123856,6 @@ printeretikett.nu
 printeretiketter.nu
 printergroup.nu
 printerpartner.nu
-printerrollen.nu
 printex.nu
 printfactory.nu
 printfection.nu
@@ -124360,6 +124391,7 @@ proffsgruppen.nu
 proffsguiden.nu
 proffsia.nu
 proffsklungan.nu
+proffslagret.nu
 proffsmagasinet.nu
 proffsmaskiner.nu
 proffspaverktyg.nu
@@ -124385,7 +124417,6 @@ profildrycker.nu
 profile-group.nu
 profile.nu
 profileer.nu
-profileerjezelf.nu
 profilegroup.nu
 profileonline.nu
 profiler.nu
@@ -124948,7 +124979,6 @@ protectdiensten.nu
 protector.nu
 protectum.nu
 protega.nu
-protein-house.nu
 protein-x.nu
 protein.nu
 proteinbar.nu
@@ -124960,7 +124990,6 @@ proteine.nu
 proteinedieet.nu
 proteinexpert.nu
 proteinexperten.nu
-proteinhouse.nu
 proteinklubben.nu
 proteinkollen.nu
 proteinpud.nu
@@ -127082,6 +127111,7 @@ raines.nu
 rainking.nu
 rainmaker.nu
 rainman.nu
+rairai.nu
 raisethestandards.nu
 raisin.nu
 raizemore.nu
@@ -129172,8 +129202,6 @@ reliver.nu
 relivio.nu
 relo.nu
 reloaded.nu
-reloadfoodbar.nu
-reloadrawfoodbar.nu
 reloaved.nu
 reloc.nu
 relode.nu
@@ -129309,6 +129337,7 @@ renalokaler.nu
 renander.nu
 renapharma.nu
 renaprojekt.nu
+renarama.nu
 renaramafonsterputs.nu
 renard.nu
 renare.nu
@@ -132632,7 +132661,6 @@ rotviksgard.nu
 rotviksgolv.nu
 rotx.nu
 rotz.nu
-rou.nu
 roubchi.nu
 roug.nu
 rouge.nu
@@ -134125,7 +134153,6 @@ saldo.nu
 saldokvar.nu
 sale.nu
 sale2u.nu
-saleforce.nu
 saleh.nu
 salemkyrkan.nu
 salemronningealtantvatt.nu
@@ -137001,7 +137028,6 @@ seks.nu
 sekschat.nu
 seksjobs.nu
 sekstant.nu
-seksuoloog.nu
 seksverhalen.nu
 seksverslaving.nu
 sekswerker.nu
@@ -137286,6 +137312,7 @@ seniorchoice.nu
 seniorcomfort.nu
 seniordays.nu
 senioren.nu
+seniorenawards.nu
 seniorencoalitie.nu
 seniorendag.nu
 seniorenservice.nu
@@ -137536,6 +137563,7 @@ serafen.nu
 serafime.nu
 serafimfinance.nu
 serafimfinans.nu
+serafimfonder.nu
 serafimgruppen.nu
 serah.nu
 serakademin.nu
@@ -139005,7 +139033,6 @@ siljansknacke.nu
 siljansleden.nu
 siljansplatt.nu
 siljansvik.nu
-siljedahl.nu
 siljemark.nu
 siljestroms.nu
 silk.nu
@@ -140391,7 +140418,6 @@ skicka-blommor.nu
 skicka-present.nu
 skicka-tarta.nu
 skicka-tartor.nu
-skicka-vidare.nu
 skickablommor.nu
 skickablommorbilligt.nu
 skickablommorgoteborg.nu
@@ -141360,7 +141386,6 @@ skvett.nu
 skvr.nu
 skvt.nu
 skw.nu
-sky-drone.nu
 sky-scanner.nu
 sky.nu
 sky88.nu
@@ -141429,7 +141454,6 @@ skydivesyd.nu
 skydmig.nu
 skydning.nu
 skydrive.nu
-skydrone.nu
 skydsgaard.nu
 skyen.nu
 skyfall.nu
@@ -146437,7 +146461,6 @@ sportbladet.nu
 sportbladetplay.nu
 sportbloggare.nu
 sportbloggen.nu
-sportboards.nu
 sportboken.nu
 sportbrace.nu
 sportbrein.nu
@@ -147239,7 +147262,6 @@ stadexpert.nu
 stadexperten.nu
 stadexpressen.nu
 stadfabriken.nu
-stadfirma-stockholm.nu
 stadfirma.nu
 stadfirmagoteborg.nu
 stadfirmaistockholm.nu
@@ -147401,6 +147423,7 @@ staffanstorpsenergi.nu
 staffansvallen.nu
 staffare.nu
 staffhorst.nu
+staffing.nu
 staffingdesk.nu
 staffkey.nu
 staffly.nu
@@ -147566,6 +147589,7 @@ stamhuset.nu
 stamkund.nu
 stamly.nu
 stamm.nu
+stammen.nu
 stammers.nu
 stammershalle.nu
 stammes.nu
@@ -149029,7 +149053,6 @@ stirezo.nu
 stisen.nu
 stistrup.nu
 stitch.nu
-stiv.nu
 stix.nu
 stjalet.nu
 stjansdal.nu
@@ -150351,7 +150374,6 @@ stressvrij.nu
 stressvrijleven.nu
 stret.nu
 stretch.nu
-stretchboards.nu
 stretchconsulting.nu
 stretchfolie.nu
 stretchtent.nu
@@ -151883,6 +151905,7 @@ supremecardwoman.nu
 supremecardworld.nu
 supremefoods.nu
 supremeforlife.nu
+supremetravel.nu
 supremo.nu
 suprnod.nu
 suprvic.nu
@@ -152601,7 +152624,6 @@ svenskanyttobostader.nu
 svenskaodlarlaget.nu
 svenskaoljebolaget.nu
 svenskaoljegrossister.nu
-svenskaonlinecasino.nu
 svenskaosflaggan.nu
 svenskaostar.nu
 svenskaostklassiker.nu
@@ -152878,6 +152900,7 @@ svenstorp.nu
 svenstrup.nu
 svent.nu
 sveorder.nu
+svepa.nu
 svepet.nu
 svepro.nu
 svera.nu
@@ -152938,6 +152961,7 @@ sverigekursen.nu
 sverigelimousiner.nu
 sverigelistan.nu
 sverigeloftet.nu
+sverigeloppet.nu
 sverigelotten.nu
 sverigelotteriet.nu
 sverigelotto.nu
@@ -153062,6 +153086,7 @@ sverigeverket.nu
 sverigevinner.nu
 sverin.nu
 sverker.nu
+sverlander.nu
 sverok.nu
 sverre.nu
 svesabsecurity.nu
@@ -153618,6 +153643,7 @@ swetechab.nu
 swetechockey.nu
 swetolk.nu
 swetown.nu
+swetrafo.nu
 swetrial.nu
 swetzen.nu
 sweved.nu
@@ -153666,7 +153692,6 @@ swip.nu
 swipe4hire.nu
 swipeafight.nu
 swipecasino.nu
-swipeforhire.nu
 swipeme.nu
 swipeyourmind.nu
 swipin.nu
@@ -154384,6 +154409,7 @@ tafelzeil.nu
 tafo.nu
 taft.nu
 tafteaik.nu
+tafvelin.nu
 tag-along.nu
 tag-fat.nu
 tag-it.nu
@@ -155299,7 +155325,6 @@ tassan.nu
 tassarunt.nu
 tassbutiken.nu
 tassemarken.nu
-tassen.nu
 tassenbedrukken.nu
 tassenupp.nu
 tassili.nu
@@ -155761,7 +155786,6 @@ teamsportia.nu
 teamsters.nu
 teamsunweb.nu
 teamsupersport.nu
-teamsweden.nu
 teamswedenenduro.nu
 teamtalent.nu
 teamtalentned.nu
@@ -157628,6 +157652,7 @@ theoriegarant.nu
 theoriegarant1dag.nu
 theoriegarantie.nu
 theoriehalen.nu
+theorieknallers.nu
 theoriekorting.nu
 theorieleren.nu
 theorienet.nu
@@ -157746,6 +157771,7 @@ theshiftband.nu
 theshininglightscompanies.nu
 theshire.nu
 theshop.nu
+theshyguyfromnowhere.nu
 thesign.nu
 thesigncompany.nu
 thesignfab.nu
@@ -158896,6 +158922,7 @@ tine.nu
 tinekeknorren.nu
 tinekeschouten.nu
 tinekhome.nu
+tinel.nu
 ting.nu
 tinga.nu
 tingaker.nu
@@ -160706,6 +160733,7 @@ traepiller.nu
 traeservice.nu
 traffas.nu
 traffer.nu
+traffic.nu
 trafficjam.nu
 trafficom.nu
 traffiq.nu
@@ -161833,7 +161861,6 @@ trossotidning.nu
 trossvik.nu
 trost.nu
 trostad.nu
-trostekmanagement.nu
 trotab.nu
 trots-op-nederland.nu
 trots.nu
@@ -163962,6 +163989,7 @@ unet.nu
 uneven.nu
 unfold.nu
 unfolded.nu
+unfoldvisions.nu
 unforsraysafe.nu
 unfucktheplanet.nu
 ung-kolding.nu
@@ -165883,6 +165911,7 @@ valkomstbonus.nu
 valkor.nu
 valkyr.nu
 valkyriakliniken.nu
+vall.nu
 valla.nu
 vallaboden.nu
 vallabygg.nu
@@ -167208,6 +167237,7 @@ varmlandsbil.nu
 varmlandslandsting.nu
 varmlandstrafik.nu
 varmlandstrafiken.nu
+varmmat.nu
 varmogo.nu
 varmprat.nu
 varmpressning.nu
@@ -168618,6 +168648,7 @@ verdenerifarver.nu
 verdensbedsteleder.nu
 verder.nu
 verdermet.nu
+verdeverdetravel.nu
 verdi.nu
 verdien.nu
 verdienen.nu
@@ -168708,6 +168739,7 @@ vergrootjeimpact.nu
 vergrootjeleerkracht.nu
 vergunningaanvraag.nu
 verhaalhalen.nu
+verhaar.nu
 verhage.nu
 verhalenvansinterklaas.nu
 verhallen.nu
@@ -168994,7 +169026,6 @@ vermolen.nu
 vermouth.nu
 vermox.nu
 vermue-chrc.nu
-vern.nu
 verna.nu
 verne.nu
 verner.nu
@@ -169370,6 +169401,7 @@ vets.nu
 vetsius.nu
 vetskap.nu
 vetsoft.nu
+vetstrak.nu
 vette.nu
 vettekulla.nu
 vetter.nu
@@ -171483,7 +171515,6 @@ vivijul.nu
 vivillhadig.nu
 vivillhasex.nu
 vivinner.nu
-vivio.nu
 viviq.nu
 vivir.nu
 vivis.nu
@@ -173519,6 +173550,7 @@ warta.nu
 warting.nu
 wartoft.nu
 wartsila.nu
+waru.nu
 warun.nu
 warzecha.nu
 warzone.nu
@@ -174559,6 +174591,7 @@ wefixtradgard.nu
 wefo.nu
 wefood.nu
 wefra.nu
+wefta.nu
 weg.nu
 wegaadvokater.nu
 wegaaneuropain.nu
@@ -176517,7 +176550,6 @@ wisler.nu
 wismann.nu
 wismar.nu
 wismer.nu
-wisniowski.nu
 wisp.nu
 wisqrent.nu
 wiss.nu
@@ -177018,7 +177050,6 @@ woowpay.nu
 woox.nu
 wooz.nu
 wopereis.nu
-wopit.nu
 wopr.nu
 wopsa.nu
 woptimize.nu
@@ -177162,7 +177193,6 @@ workstudio.nu
 workstyles.nu
 worksystem.nu
 worktrainer.nu
-worku.nu
 workway.nu
 workwear-store.nu
 workwear.nu
@@ -178965,7 +178995,6 @@ xn--bytravet-8za.nu
 xn--byvgen30-2za.nu
 xn--caferummet-45a.nu
 xn--cafesdermalm-8ib.nu
-xn--campingaffren-kfb.nu
 xn--campustotalfrsvar-b0b.nu
 xn--canadakk-t4a.nu
 xn--cancersmrta-s8a.nu
@@ -179829,6 +179858,7 @@ xn--flgfixarna-q5a.nu
 xn--flgger-4ya.nu
 xn--flgmed-bya.nu
 xn--flgrengring-l8a4v.nu
+xn--flickardet-75a.nu
 xn--flinksjrn-12a.nu
 xn--flje-5qa.nu
 xn--fljebilar-07a.nu
@@ -182236,7 +182266,6 @@ xn--klls-loa.nu
 xn--klmskydd-1za.nu
 xn--kln-sna.nu
 xn--klnning-6wa.nu
-xn--klockargrdens-wfb.nu
 xn--klom-moa.nu
 xn--klstrd-fua4l.nu
 xn--kltr-ooa.nu
@@ -185019,6 +185048,7 @@ xn--rttln-gra3k.nu
 xn--rttman-bua.nu
 xn--rttmat-bua.nu
 xn--rttmklare-v2ad.nu
+xn--rttmrkt-5wad.nu
 xn--rttor-mra.nu
 xn--rttsakuten-q5a.nu
 xn--rttshaverist-gcb.nu
@@ -186513,6 +186543,7 @@ xn--svenskamnster-pmb.nu
 xn--svenskamssan-ncb.nu
 xn--svenskant-22a.nu
 xn--svenskantcasino-7kb.nu
+xn--svenskantcasinon-2nb.nu
 xn--svenskanyttobostder-vwb.nu
 xn--svenskapressbyrn-rob.nu
 xn--svenskardakorset-twb.nu
@@ -189143,6 +189174,7 @@ zalando.nu
 zaldo.nu
 zalencentrum.nu
 zaligezomerweken.nu
+zalip.nu
 zalm.nu
 zalty.nu
 zam.nu
@@ -190445,6 +190477,7 @@ zylivist.nu
 zyme.nu
 zymurg.nu
 zyn.nu
+zynas.nu
 zynatic.nu
 zynga.nu
 zynn.nu
